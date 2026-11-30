@@ -8,7 +8,6 @@
 
 - 🎓 Estudiante de **Ingeniería en Software** en la UDLA (Quito, Ecuador).
 - 💻 Construyendo proyectos en **Java, C, Python** y desarrollo web moderno.
-- 🎮 Creando prototipos de videojuegos indie en **Godot 4** y **Roblox Studio**.
 - 🐧 Usuario y entusiasta de **Arch Linux (Hyprland)**, hardware y optimización de PCs.
 - 🌱 Explorando arquitectura de software, IoT (ESP32) y diseño de interfaces (UI/UX).
 
