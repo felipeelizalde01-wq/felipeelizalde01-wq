@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 185" width="880" height="185" role="img" aria-label="Felipe Elizalde — Software Engineering Student">
+  <defs>
+    <pattern id="dot-grid-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#CBD5E1" fill-opacity="0.6" />
+    </pattern>
+    <radialGradient id="glow-light" cx="85%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.09" />
+      <stop offset="50%" stop-color="#9333EA" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="50%" stop-color="#9333EA" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="879" height="184" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <rect x="0" y="0" width="880" height="185" fill="#F8FAFC" />
+    <rect x="0" y="0" width="880" height="185" fill="url(#dot-grid-light)" />
+    <rect x="0" y="0" width="880" height="185" fill="url(#glow-light)" />
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="184" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1" />
+
+  <!-- Left vertical accent bar -->
+  <rect x="32" y="34" width="4" height="117" rx="2" fill="url(#accent-light)" />
+
+  <!-- Left typography -->
+  <text x="54" y="54" fill="#4F46E5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.6">SOFTWARE ENGINEERING · UDLA</text>
+  <text x="54" y="96" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.5">Felipe Elizalde</text>
+  <text x="54" y="123" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Building clean web interfaces, OOP systems &amp; low-level C tools</text>
+  <text x="54" y="148" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">Quito, Ecuador  ·  Arch Linux &amp; Hyprland  ·  UI/UX &amp; IoT</text>
+
+  <!-- Right code card -->
+  <rect x="576" y="28" width="272" height="129" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <circle cx="594" cy="44" r="4" fill="#FF5F56" />
+  <circle cx="607" cy="44" r="4" fill="#FFBD2E" />
+  <circle cx="620" cy="44" r="4" fill="#27C93F" />
+  <text x="832" y="47" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">profile.json</text>
+  <line x1="576" y1="56" x2="848" y2="56" stroke="#E2E8F0" stroke-width="1" />
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.2">
+    <text x="590" y="75" fill="#64748B">{</text>
+    <text x="600" y="92"><tspan fill="#0F172A">"role"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#4F46E5">"Software Eng. Student"</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="600" y="108"><tspan fill="#0F172A">"stack"</tspan><tspan fill="#64748B">: [</tspan><tspan fill="#0D9488">"Java"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#0D9488">"JS"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#0D9488">"Python"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#0D9488">"C"</tspan><tspan fill="#64748B">],</tspan></text>
+    <text x="600" y="124"><tspan fill="#0F172A">"os"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#4F46E5">"Arch Linux (Hyprland)"</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="600" y="140"><tspan fill="#0F172A">"focus"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#7C3AED">"Architecture &amp; UI/UX"</tspan></text>
+    <text x="590" y="152" fill="#64748B">}</text>
+  </g>
+</svg>
